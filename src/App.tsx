@@ -69,7 +69,7 @@ export default function App() {
           Splatoon3 ランダム二つ名
         </h1>
 
-        <SearchBox searchText={query} onSearch={handleSearch} />
+        <SearchBox key={query} searchText={query} onSearch={handleSearch} />
 
         <div className="grid md:grid-cols-2 sm:grid-cols-1 gap-2 mt-4">
           {results.map((titleImage) => (
