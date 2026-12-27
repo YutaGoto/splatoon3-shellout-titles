@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from "react";
+import { useState, type FormEvent } from "react";
 
 type SearchBoxProps = {
   searchText: string;
@@ -7,10 +7,6 @@ type SearchBoxProps = {
 
 export const SearchBox = ({ searchText, onSearch }: SearchBoxProps) => {
   const [input, setInput] = useState(searchText);
-
-  useEffect(() => {
-    setInput(searchText);
-  }, [searchText]);
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
